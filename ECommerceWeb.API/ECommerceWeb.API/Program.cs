@@ -92,7 +92,7 @@ builder.Services.AddSwaggerGen(options =>
 });
 
 builder.Services.AddCors(options => options.AddPolicy("React", policy =>
-    policy.WithOrigins("http://localhost:5173").AllowAnyHeader().AllowAnyMethod()));
+    policy.WithOrigins("http://localhost:5173", "https://e-com-mystore.vercel.app").AllowAnyHeader().AllowAnyMethod()));
 
 var app = builder.Build();
 
