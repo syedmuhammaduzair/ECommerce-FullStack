@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace ECommerceWeb.API.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20261229082203_Initial")]
-    partial class Initial
+    [Migration("20261230134322_InitialCreate")]
+    partial class InitialCreate
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

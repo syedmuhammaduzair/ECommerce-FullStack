@@ -96,6 +96,12 @@ builder.Services.AddCors(options => options.AddPolicy("React", policy =>
 
 var app = builder.Build();
 
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+    await db.Database.MigrateAsync();
+}
+
 await DbSeeder.SeedAsync(app.Services, app.Configuration);
 
 app.UseMiddleware<ExceptionMiddleware>();
